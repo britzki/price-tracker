@@ -1,5 +1,5 @@
 import cron from 'node-cron'
-import { getProductPrice } from '../services/mercadolivre.js'
+import { getProductPrice } from '../services/products.js'
 import supabase from '../services/supabase.js'
 
 const PRODUCTS = ['1', '2', '3']
